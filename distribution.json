@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "name": "pan",
+  "version": "0.1.0",
+  "server": "https://pan.xinpianchang.com",
+  "install_url": "https://github.com/xinpianchang/pan-cli/blob/main/INSTALL.md",
+  "assets": {
+    "pan-cli-v0.1.0.zip": {
+      "url": "https://github.com/xinpianchang/pan-cli/releases/download/v0.1.0/pan-cli-v0.1.0.zip",
+      "sha256": "51a083616364c9050e661bd22859074b121822a701c471d799ac8a9a1bcb04f9"
+    }
+  }
+}
